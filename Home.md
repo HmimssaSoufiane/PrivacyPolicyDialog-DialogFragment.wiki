@@ -1,2 +1,2 @@
 Welcome to the PrivacyPolicyDialog wiki!
-![screenshot](https://github.com/HmimssaSoufiane/PrivacyPolicyDialog/blob/master)
+![screenshot](https://github.com/HmimssaSoufiane/PrivacyPolicyDialog/blob/master/Screenshot.png)
